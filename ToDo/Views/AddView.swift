@@ -9,7 +9,7 @@ import SwiftUI
 
 struct AddView: View {
     
-   
+    // MARK:
     @Environment(\.dismiss) var dismiss
     @EnvironmentObject var listViewModel: ListViewModel
     @State var alerTitle: String = ""
@@ -67,8 +67,7 @@ struct AddView: View {
 
 
 
-
-// - Reusable components for TextField & Button
+// MARK: - REUSABLE COMPONENTS(TextField & Button)
 extension View {
     
     func textFieldModifier() -> some View {
