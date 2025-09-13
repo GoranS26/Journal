@@ -25,7 +25,7 @@ struct MainView: View {
             }
             Tab("Notes", systemImage: "note.text"){
                     NavigationStack   {
-                        NotesView()
+                       NotesView()
                 }
             }
             Tab("Settings", systemImage: "gear"){

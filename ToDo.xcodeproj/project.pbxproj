@@ -6,13 +6,8 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		533CDB342E75644B004233A4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 533CDB332E75644B004233A4 /* LaunchScreen.storyboard */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
 		533CDB0E2E7326AB004233A4 /* ToDo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToDo.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		533CDB332E75644B004233A4 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -37,7 +32,6 @@
 		533CDB052E7326AB004233A4 = {
 			isa = PBXGroup;
 			children = (
-				533CDB332E75644B004233A4 /* LaunchScreen.storyboard */,
 				533CDB102E7326AB004233A4 /* ToDo */,
 				533CDB0F2E7326AB004233A4 /* Products */,
 			);
@@ -115,7 +109,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				533CDB342E75644B004233A4 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

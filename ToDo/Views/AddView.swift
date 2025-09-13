@@ -66,10 +66,13 @@ struct AddView: View {
 
 
 
-struct TextFieldModifier: ViewModifier {
+
+
+// - Reusable components for TextField & Button
+extension View {
     
-    func body(content: Content) -> some View {
-        content
+    func textFieldModifier() -> some View {
+        self
             .padding(.horizontal)
             .frame(height: 50)
             .background(Color.secondary.opacity(0.2))
@@ -77,19 +80,9 @@ struct TextFieldModifier: ViewModifier {
     }
 }
 
-
-extension View {
-    
-    func textFieldModifier() -> some View {
-        modifier(TextFieldModifier())
-    }
-    
-}
-
-struct ButtonStyleModifier: ViewModifier {
-    
-    func body(content: Content) -> some View {
-        content
+extension  View {
+    func buttonStyleModifier() -> some View {
+        self
             .foregroundStyle(.white)
             .font(.headline)
             .frame(height: 50)
@@ -97,13 +90,4 @@ struct ButtonStyleModifier: ViewModifier {
             .background(Color.blue)
             .clipShape(RoundedRectangle(cornerRadius: 10))
     }
-}
-
-
-extension View {
-    
-    func buttonStyleModifier() -> some View {
-        modifier(ButtonStyleModifier())
-    }
-    
 }
