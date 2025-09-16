@@ -13,8 +13,8 @@ struct ListRowView: View {
     
     var body: some View {
         HStack {
-            Image(systemName: item.isCompleted ? "checkmark.circle" : "circle")
-                .foregroundStyle(item.isCompleted ? .green : .red)
+            Image(systemName: item.isCompleted ? "checkmark.circle.fill" : "circle")
+                .foregroundStyle(item.isCompleted ? .blue : .gray)
             Text(item.title)
             Spacer()
         }
@@ -26,5 +26,4 @@ struct ListRowView: View {
 
 #Preview {
     ListRowView(item: ItemModel(title: "This is the first item!", isCompleted: true))
-        
 }

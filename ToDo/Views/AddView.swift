@@ -9,9 +9,10 @@ import SwiftUI
 
 struct AddView: View {
     
-    // MARK:
+    // MARK: PROPERTIES
     @Environment(\.dismiss) var dismiss
     @EnvironmentObject var listViewModel: ListViewModel
+    
     @State var alerTitle: String = ""
     @State var showAlert: Bool = false
     @State var textFieldString: String = ""
@@ -60,12 +61,10 @@ struct AddView: View {
 
 #Preview {
         AddView()
+    // Added enviroment object modifier to prevent preview crash
     .environmentObject(ListViewModel())
   
 }
-
-
-
 
 // MARK: - REUSABLE COMPONENTS(TextField & Button)
 extension View {
@@ -76,10 +75,12 @@ extension View {
             .frame(height: 50)
             .background(Color.secondary.opacity(0.2))
             .clipShape(RoundedRectangle(cornerRadius: 10))
+        
     }
 }
 
 extension  View {
+    
     func buttonStyleModifier() -> some View {
         self
             .foregroundStyle(.white)
@@ -88,5 +89,6 @@ extension  View {
             .frame(maxWidth: .infinity)
             .background(Color.blue)
             .clipShape(RoundedRectangle(cornerRadius: 10))
+        
     }
 }
