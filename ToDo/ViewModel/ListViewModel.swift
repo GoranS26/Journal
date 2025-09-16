@@ -8,9 +8,9 @@
 import Foundation
 
 
-class ListViewModel: ObservableObject{
+@Observable class ListViewModel{
     
-    @Published var items: [ItemModel] = [] {
+        var items: [ItemModel] = [] {
         didSet {
             saveItem()
         }

@@ -11,7 +11,7 @@ struct AddView: View {
     
     // MARK: PROPERTIES
     @Environment(\.dismiss) var dismiss
-    @EnvironmentObject var listViewModel: ListViewModel
+    @Environment(ListViewModel.self) var listViewModel
     
     @State var alerTitle: String = ""
     @State var showAlert: Bool = false
@@ -62,7 +62,7 @@ struct AddView: View {
 #Preview {
         AddView()
     // Added enviroment object modifier to prevent preview crash
-    .environmentObject(ListViewModel())
+    .environment(ListViewModel())
   
 }
 

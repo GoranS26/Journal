@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ListView: View {
     
-    @EnvironmentObject var viewModel: ListViewModel
+    @Environment(ListViewModel.self) private var viewModel
     @State private var addViewIsPresented: Bool = false
     
         var body: some View {
@@ -70,8 +70,8 @@ struct ListView: View {
 
 #Preview {
         ListView()
-    // Added enviroment object modifier to prevent preview crash
-    .environmentObject(ListViewModel())
+    // Added enviroment modifier to prevent preview crash
+    .environment(ListViewModel())
 }
 
 
